@@ -295,5 +295,32 @@
     "description": "",
     "image": "",
     "showInStatistics": true
+  },
+  {
+    "id": 34,
+    "firstName": "Zoyla",
+    "gender": "F",
+    "fullName": "Zoyla Hernandez",
+    "description": "",
+    "image": "",
+    "showInStatistics": true
+  },
+  {
+    "id": 35,
+    "firstName": "Atilio",
+    "gender": "M",
+    "fullName": "Atilio Canales",
+    "description": "",
+    "image": "",
+    "showInStatistics": true
+  },
+  {
+    "id": 36,
+    "firstName": "Denis",
+    "gender": "M",
+    "fullName": "Denis Angeris",
+    "description": "",
+    "image": "",
+    "showInStatistics": true
   }
 ]
